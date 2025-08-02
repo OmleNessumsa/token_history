@@ -18,7 +18,7 @@ export default function handler(req, res) {
 
   // 3) Bouw je JWT-payload en header
   const now = Math.floor(Date.now() / 1000)
-  const uri = `GET api.coinbase.com/api/v3/brokerage/orders/historical`
+  const uri = `GET api.coinbase.com/api/v3/brokerage/orders/historical/batch`
 
   const payload = {
     iss: 'cdp',
